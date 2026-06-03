@@ -12,7 +12,7 @@ st.title("📊 Otimizador de Corte de Bobina")
 st.sidebar.header("Parâmetros")
 
 principal = st.sidebar.number_input("Largura Da Bobina Original (cm)", value=0)
-comprimento = st.sidebar.number_input("Passo de Corte (cm)", value=0)
+comprimento = st.sidebar.number_input("Passo de Corte (cm)", value=0.0, step=0.1, format="%2f")
 gramatura_original = st.sidebar.number_input("Gramatura Original (g/m²)", value=0)
 bobina = st.sidebar.number_input("Largura da Bobina Alternativa (cm)", value=0)
 gramatura_alternativa = st.sidebar.number_input("Gramatura do Alternativo (g/m²)", value=0)
