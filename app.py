@@ -32,7 +32,7 @@ if st.sidebar.button("🔍 Calcular"):
         st.write(f"**Ponta:** {resultado['melhor']['nome']}")
         st.write(f"**Peças da ponta:** {resultado['melhor']['total']}")
         st.write(f"**Perda:** {resultado['melhor']['perda_percentual']:.2f}%")
-        st.write(f"**Passadas:** {resultado['passadas']}")
+        st.write(f"**Folhas:** {resultado['passadas']}")
 
     st.subheader("⚖️ Pesos")
     st.write(f"Peso Líquido Original: {resultado['peso_liq_original']:.2f} kg")
