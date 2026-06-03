@@ -11,10 +11,12 @@ st.title("📊 Otimizador de Corte de Bobina")
 
 st.sidebar.header("Parâmetros")
 
-principal = st.sidebar.number_input("Largura principal (cm)", value=54)
-bobina = st.sidebar.number_input("Bobina alternativa (cm)", value=79)
-comprimento = st.sidebar.number_input("Comprimento (cm)", value=96)
-folhas = st.sidebar.number_input("Quantidade de folhas", value=3500)
+principal = st.sidebar.number_input("Largura Da Bobina Original (cm)", value=0)
+comprimento = st.sidebar.number_input("Passo de Corte (cm)", value=0)
+gramatura_original = st.sidebar.number_input("Gramatura Original (g/m²)", value=0)
+bobina = st.sidebar.number_input("Largura da Bobina Alternativa (cm)", value=0)
+gramatura_alternativa = st.sidebar.number_input("Gramatura do Alternativo (g/m²)", value=0)
+folhas = st.sidebar.number_input("Quantidade de folhas", value=0)
 
 # =========================
 # EXECUÇÃO
@@ -22,7 +24,7 @@ folhas = st.sidebar.number_input("Quantidade de folhas", value=3500)
 
 if st.sidebar.button("🔍 Calcular"):
 
-    resultado = calcular_plano(principal, bobina, comprimento, folhas)
+    resultado = calcular_plano(principal, bobina, comprimento, folhas, gramatura_original, gramatura_alternativa)
 
     st.subheader("✅ Resultado")
 
