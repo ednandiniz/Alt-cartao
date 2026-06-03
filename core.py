@@ -1,10 +1,7 @@
 import matplotlib.pyplot as plt
 import math
 
-def calcular_plano(principal, bobina, comprimento_bobina, qtde_folhas):
-
-    gramatura_original = 250
-    gramatura_alternativa = 250
+def calcular_plano(principal, bobina, comprimento_bobina, qtde_folhas,gramatura_original, gramatura_alternativa):
 
     # =========================
     # CÁLCULOS INICIAIS
